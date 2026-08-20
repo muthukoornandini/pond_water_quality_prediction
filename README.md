@@ -1,5 +1,7 @@
 # 🐟 Pond Water Quality Prediction — Deep Learning Project
+## 🌊 Live Demo
 
+🚀 **[Click here to open the Pond Water Quality Prediction App](https://pondwaterqualityprediction-qecje6d8fvzgoxcxnwevmi.streamlit.app/)**
 Predicts pond water quality from sensor readings using two Keras/TensorFlow
 neural networks:
 
